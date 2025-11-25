@@ -31,6 +31,41 @@
   - [Peer-reviewed](#peer-reviewed)
   - [Invited and self-hosted](#invited-and-self-hosted)
 
+
+# Awesome Zama – Resources for Fully Homomorphic Encryption (FHE)
+
+A curated list of resources, tutorials, libraries, and examples to help you get started with Zama and FHE.
+
+---
+
+## Resources
+
+### Tutorials
+- [Zama FHE Beginner Guide](https://www.zama.ai/blog/fhe-for-beginners) – A friendly guide for newcomers.
+- [FHE Explained](https://www.microsoft.com/en-us/research/blog/fully-homomorphic-encryption-explained/) – Introductory explanation of FHE concepts.
+
+### Libraries
+- [Concrete FHE](https://github.com/zama-ai/concrete) – Zama’s open-source FHE library.
+- [Concrete-Numpy](https://github.com/zama-ai/concrete-numpy) – Python wrapper for experimenting with FHE using NumPy.
+
+### Community & Examples
+- [Zama Discord](https://discord.gg/zama) – Join the Zama community for discussions and help.
+- [Awesome FHE Examples](https://github.com/axinc-ai/awesome-fhe-examples) – Curated examples of FHE in action.
+
+---
+
+## Contribution Guide
+
+If you find a typo, broken link, or a useful resource, feel free to contribute:
+
+1. Click **Fork** at the top right.  
+2. Edit the README.  
+3. Create a new branch for your changes (e.g., `beginner-edit`).  
+4. Submit a Pull Request.
+
+> ✅ **Beginner-friendly contribution idea:**  
+> Add a small resource like a tutorial link, or fix a typo — these are very valuable and safe for first-time contributors!
+
 ## Libraries and solutions
 Zama's FHE libraries and solutions
 
